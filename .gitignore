@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Uploaded/processed images (generated at runtime)
+static/images/current_degraded.jpg
+static/images/current_enhanced.jpg
+
+# EasyOCR model cache
+~/.EasyOCR/
